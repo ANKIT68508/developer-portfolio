@@ -1,4 +1,3 @@
-cat > LEARNING_ROADMAP.md << 'EOF'
 # Learning Roadmap - ANKIT
 K.R. Mangalam University | B.Tech CSE | Batch 2026-30
 
@@ -73,4 +72,3 @@ Muddasir Ansari - I plan to approach him for guidance on projects and career dir
 - End of Sem 4: First internship application sent, AWS cert, 1 full-stack project
 - End of Sem 5: Internship complete, 2 specialisation projects, portfolio polished
 - End of Sem 6: Placement secured or strong offers in hand
-EOF
